@@ -2,7 +2,7 @@
 window.APP_CONFIG = {
   // Google Apps Script 網頁應用程式網址（結尾是 /exec）。
   // 留空 = 離線展示模式：資料只存在這台電腦的瀏覽器，不會上傳。
-  TRACKING_ENDPOINT: "",
+  TRACKING_ENDPOINT: "https://script.google.com/macros/s/AKfycbxJB_EZzZMjodBhkopJsG96bWlkkhFz7dSBtCe2YCPuw8KRwgLPsp4gCon3ACLRXlrmXw/exec",
 
   // 任一版本有效聆聽達到這個比例，就解鎖該單元測驗。
   QUIZ_UNLOCK_THRESHOLD: 0.8,

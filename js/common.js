@@ -76,6 +76,7 @@
     const i = queue.findIndex((q) => q.key === key);
     if (i >= 0) queue[i] = item; else queue.push(item);
     store.set("queue", queue);
+    listeners.forEach((fn) => fn(null, null));      // 讓畫面立刻顯示「等待上傳」
     flush();
   }
 
@@ -110,7 +111,9 @@
       listeners.forEach((fn) => fn(null, null));
     }
   }
+  const pendingQuiz = () => store.get("queue", []).filter((q) => q.body.kind === "quiz_result").map((q) => q.body.record.attempt_id);
   if (online) {
+    window.addEventListener("beforeunload", (e) => { if (pendingQuiz().length) e.preventDefault(); });   // 成績還沒送完，先提醒
     window.addEventListener("online", flush);
     setInterval(flush, 60000);
   }
@@ -129,7 +132,7 @@
 
   window.App = {
     cfg, online, store, esc, $, $$, uid, mmss, when, mergeSegments, segmentSeconds,
-    send, flush, onSync: (fn) => listeners.push(fn), pending: () => store.get("queue", []).length,
+    send, flush, onSync: (fn) => listeners.push(fn), pending: () => store.get("queue", []).length, pendingQuiz,
     loadContent, loadErrorHtml
   };
 })();

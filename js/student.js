@@ -43,8 +43,10 @@
   /* 後端已確認的紀錄排在前面，再接上尚未同步的本機紀錄。 */
   function history(uId) {
     const u = unitState(uId);
-    return u.server.map((h) => h.score).concat(u.attempts.filter((a) => !a.synced).map((a) => a.score));
+    return u.server.map((h) => h.score).concat(u.attempts.filter((a) => !App.online || isPending(a)).map((a) => a.score));
   }
+  /* 已交卷、後端還沒確認。離線試用時留下的作答不在佇列裡，連線後不算紀錄。 */
+  function isPending(a) { return App.online && !a.synced && App.pendingQuiz().includes(a.attempt_id); }
 
   // ---------- 聆聽紀錄列 ----------
   function sessionRow() {
@@ -174,6 +176,7 @@
   function historyLine(uId) {
     const h = history(uId);
     if (!h.length) return "";
+    if (unitState(uId).attempts.some(isPending)) return `<p class="history"><b>成績上傳中，請先不要關閉網頁</b><span>老師端確認後，才會顯示正式紀錄。</span></p>`;
     return `<p class="history"><b>首次正式成績：${h[0]} 分</b><span>共作答 ${h.length} 次</span><span>歷次成績：${h.join(" → ")}</span></p>`;
   }
 
@@ -339,7 +342,7 @@
     box.innerHTML = `
       <div class="card result">
         <div class="score"><b>${attempt.score}</b><span>／100 分</span></div>
-        <div><p class="eyebrow">${esc(unit.label)}・${attempt.attempt_type === "official_first" ? "首次正式成績" : "第 " + attempt.attempt_number + " 次作答（練習）"}</p>
+        <div><p class="eyebrow">${esc(unit.label)}・${isPending(attempt) ? "成績上傳中" : App.online && !attempt.synced ? "試用時的作答（不計分）" : attempt.attempt_type === "official_first" ? "首次正式成績" : "第 " + attempt.attempt_number + " 次作答（練習）"}</p>
           <h1 id="quizTitle">答對 ${attempt.correct_count}／${unit.quiz.length} 題</h1>
           ${historyLine(unit.id)}
           <div class="result-btns"><button type="button" class="btn primary" id="retry">再練習一次</button><button type="button" class="btn" id="toListen">回聽力練習</button></div></div>
