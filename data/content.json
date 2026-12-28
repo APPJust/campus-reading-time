@@ -1,0 +1,841 @@
+{
+ "schema": 1,
+ "points_per_question": 10,
+ "units": [
+  {
+   "id": "unit1",
+   "label": "Unit 1",
+   "title": "Honeybees Social Distance to Prevent Disease, Too",
+   "title_zh": "蜜蜂也會保持社交距離",
+   "accent": "US",
+   "accent_zh": "美式英語",
+   "theme": "honey",
+   "hosts": {
+    "female": "Mia",
+    "male": "Leo"
+   },
+   "summary_en": "A study in Science Advances found that honeybees infected with Varroa mites change how they use the space in their hive. Older foragers dance near the periphery, away from the young bees and larvae, while grooming becomes more intense in the center. In small cages, however, infected bees socialized more, not less. The authors suggest a trade-off between limiting disease and maintaining communication.",
+   "summary_zh": "刊登於 Science Advances 的研究發現，感染蜂蟹蟎的蜜蜂會改變蜂巢內的空間使用方式：年長的採集蜂改到外圍跳舞，遠離中央的幼蜂與幼蟲；中央區域則加強互相清理。不過，關在小籠子裡的感染蜜蜂反而更常互動，作者認為這反映了「限制疾病傳播」與「維持溝通」之間的取捨。",
+   "versions": [
+    {
+     "id": "basic_slow",
+     "label": "Basic Slow",
+     "label_zh": "基礎慢速版",
+     "desc_zh": "全英文，CEFR A2–B1，短句、慢速",
+     "title": "Honeybees Keep Their Distance",
+     "audio": "audio/unit1_basic_slow.mp3",
+     "transcript": [
+      {
+       "speaker": "Leo",
+       "text": "Hello, and welcome to Campus Reading Time. I'm Leo."
+      },
+      {
+       "speaker": "Mia",
+       "text": "And I'm Mia. Today, we are talking about honeybees... and about staying healthy."
+      },
+      {
+       "speaker": "Leo",
+       "text": "This story is close to my life, Mia. In my first week of college, I got the flu."
+      },
+      {
+       "speaker": "Mia",
+       "text": "Oh no. In your first week?"
+      },
+      {
+       "speaker": "Leo",
+       "text": "Yes. I stayed in my dorm room for five days. But my roommate, Kevin, was great. Every day, he put hot soup outside my door. Then he sent me a message, and he walked away."
+      },
+      {
+       "speaker": "Mia",
+       "text": "So Kevin kept his distance, but he still took care of you. Honeybees do something like that, too."
+      },
+      {
+       "speaker": "Leo",
+       "text": "Do you know much about bees?"
+      },
+      {
+       "speaker": "Mia",
+       "text": "A little. My uncle keeps bees in Nantou. When I visit him, he always says, \"Wear white, or a light color. Never wear black near the bees.\" Dark clothes can make bees angry."
+      },
+      {
+       "speaker": "Leo",
+       "text": "Good to know! So, what problem do the bees in our reading have?"
+      },
+      {
+       "speaker": "Mia",
+       "text": "They have mites. A mite is a very small animal with eight legs. These mites live on bees and eat from their bodies. They can also carry viruses."
+      },
+      {
+       "speaker": "Leo",
+       "text": "So the mite is a parasite. It lives on another animal, and it takes food from it."
+      },
+      {
+       "speaker": "Mia",
+       "text": "Right. And scientists in Italy asked a question. When bees have mites, do they change how they live?"
+      },
+      {
+       "speaker": "Leo",
+       "text": "And the answer is yes. The older bees are called foragers. They go out and look for food. When there are mites, these older bees dance near the edge of the hive."
+      },
+      {
+       "speaker": "Mia",
+       "text": "And the young bees and the baby bees stay in the center. So the sick, older bees stay away from the young ones."
+      },
+      {
+       "speaker": "Leo",
+       "text": "I think a hive is like a hospital. The babies are in a room in the middle. And if a visitor has a cough, he must wait at the front door."
+      },
+      {
+       "speaker": "Mia",
+       "text": "A hospital. I like that. It is easy to remember."
+      },
+      {
+       "speaker": "Leo",
+       "text": "But wait... why do bees dance?"
+      },
+      {
+       "speaker": "Mia",
+       "text": "The dance is a map. It tells the other bees, \"The food is over there.\""
+      },
+      {
+       "speaker": "Leo",
+       "text": "I tried that once! At a summer camp, I danced like a bee. I wanted to show my team the way to the cafeteria. But they followed my dance... and we all walked to the parking lot."
+      },
+      {
+       "speaker": "Mia",
+       "text": "So you are a very bad bee, Leo."
+      },
+      {
+       "speaker": "Leo",
+       "text": "I am. Now, in the center of the hive, the bees also clean each other more. We call this grooming. They take the mites off."
+      },
+      {
+       "speaker": "Mia",
+       "text": "Yes. They protect the center, because the young bees are very important. And bees are not the only animals. The reading talks about ants, lobsters, and birds. But I know one more. Vampire bats!"
+      },
+      {
+       "speaker": "Leo",
+       "text": "Vampire bats? Really?"
+      },
+      {
+       "speaker": "Mia",
+       "text": "Really. When vampire bats feel sick, they spend less time with other bats."
+      },
+      {
+       "speaker": "Leo",
+       "text": "Wow. But here is the surprise. The scientists also put some bees in small cages. The sick bees in the cages did not stay apart. They touched each other more, and they shared more food. Why?"
+      },
+      {
+       "speaker": "Mia",
+       "text": "I think it is about the group. In a small group, everyone needs everyone. If you lose contact, you lose too much. So the bees stay close."
+      },
+      {
+       "speaker": "Leo",
+       "text": "So distance has a price. It is a trade-off. You get something, but you also lose something."
+      },
+      {
+       "speaker": "Mia",
+       "text": "Exactly. I felt that when our classes were online. I missed my study group. So every Wednesday night, we turned on our cameras and ate instant noodles together."
+      },
+      {
+       "speaker": "Leo",
+       "text": "Did you study?"
+      },
+      {
+       "speaker": "Mia",
+       "text": "No! No homework. Just noodles and talking. It really helped."
+      },
+      {
+       "speaker": "Leo",
+       "text": "Okay, a question for you. You have a small cold. Do you go to class?"
+      },
+      {
+       "speaker": "Mia",
+       "text": "No. I stay home. I don't want to make other people sick."
+      },
+      {
+       "speaker": "Leo",
+       "text": "Hmm, I don't agree. If it is only a small cold, I wear a mask, and I sit in the back row."
+      },
+      {
+       "speaker": "Mia",
+       "text": "Well... can we agree on one thing? Email the teacher before class."
+      },
+      {
+       "speaker": "Leo",
+       "text": "Yes. Email first. Then decide. I agree with that."
+      },
+      {
+       "speaker": "Mia",
+       "text": "And I have one idea for new students. Before midterms, find two sick-day buddies. These are two people who can bring you food, or share their notes, when you are sick."
+      },
+      {
+       "speaker": "Leo",
+       "text": "Two sick-day buddies. Kevin was mine! So, Mia, what can we learn from the bees?"
+      },
+      {
+       "speaker": "Mia",
+       "text": "Here is my answer. Step back, but don't disappear. Protect weak people, but keep talking to your friends."
+      },
+      {
+       "speaker": "Leo",
+       "text": "Step back, but don't disappear. That's perfect. Thank you for listening, everyone. Stay healthy!"
+      },
+      {
+       "speaker": "Mia",
+       "text": "And be nice to bees. Bye-bye!"
+      }
+     ]
+    },
+    {
+     "id": "natural_b2",
+     "label": "Natural B2",
+     "label_zh": "自然聊天版",
+     "desc_zh": "全英文，CEFR B2，自然語速",
+     "title": "Step Back, But Don't Disappear",
+     "audio": "audio/unit1_natural_b2.mp3",
+     "transcript": [
+      {
+       "speaker": "Leo",
+       "text": "Hey everyone, welcome back to Campus Reading Time. I'm Leo."
+      },
+      {
+       "speaker": "Mia",
+       "text": "And I'm Mia. Today's article says honeybees practice social distancing. Which sounds like a joke, but it's real science."
+      },
+      {
+       "speaker": "Leo",
+       "text": "You know, it took me straight back to my freshman year. The very first week in the dorm, I came down with the flu."
+      },
+      {
+       "speaker": "Mia",
+       "text": "Ouch. Great way to make friends."
+      },
+      {
+       "speaker": "Leo",
+       "text": "Right? But my roommate Kevin was amazing. He'd leave a bowl of hot soup outside my door, text me, and be gone before I opened it. Five days in a row."
+      },
+      {
+       "speaker": "Mia",
+       "text": "So he limited the spread without abandoning you. Honestly, that's the whole article in one story."
+      },
+      {
+       "speaker": "Leo",
+       "text": "Wait, don't you have bees in your family?"
+      },
+      {
+       "speaker": "Mia",
+       "text": "My uncle does! He keeps hives up in Nantou. And his number one rule for visitors is, wear white, or something light. Never black. Bees tend to get defensive around dark colors."
+      },
+      {
+       "speaker": "Leo",
+       "text": "Noted. So what's threatening the bees in this study?"
+      },
+      {
+       "speaker": "Mia",
+       "text": "A mite called Varroa destructor. It's a parasite, meaning it lives on the bee and steals from it. It feeds on the bee's organs. And it can harbor viruses, so it carries them around inside its body."
+      },
+      {
+       "speaker": "Leo",
+       "text": "A tiny vampire with a virus collection. Lovely."
+      },
+      {
+       "speaker": "Mia",
+       "text": "So a team at the University of Sassari, in Italy, looked at infected colonies. They found that the older foragers, the ones who go out searching for food, moved their dances toward the periphery of the hive. You know, the outer edge."
+      },
+      {
+       "speaker": "Leo",
+       "text": "While the nurse bees and the larvae, basically the babies, stay safe in the center."
+      },
+      {
+       "speaker": "Mia",
+       "text": "Exactly. The risky adults keep away from the vulnerable ones."
+      },
+      {
+       "speaker": "Leo",
+       "text": "I picture it like a hospital. The newborn babies are in a ward right in the middle, and any visitor with a cough gets stopped at the front entrance."
+      },
+      {
+       "speaker": "Mia",
+       "text": "Ooh, that's a good comparison. And the dance itself is how foragers say, \"Hey, there's food over there.\""
+      },
+      {
+       "speaker": "Leo",
+       "text": "Okay, confession. I tried that at a summer camp once. I did a full bee dance to lead my team to the cafeteria. They interpreted it with total confidence... and marched us all to the parking lot."
+      },
+      {
+       "speaker": "Mia",
+       "text": "Your colony would starve, Leo."
+      },
+      {
+       "speaker": "Leo",
+       "text": "No question. Now, the infected bees also groomed each other more intensely in the center. So they were picking parasites off one another, right where the young bees live."
+      },
+      {
+       "speaker": "Mia",
+       "text": "Which makes sense. You put your best defense around your most valuable members. And it's not just bees. The article mentions ants, lobsters, birds and primates. But my favorite example isn't in there. Vampire bats!"
+      },
+      {
+       "speaker": "Leo",
+       "text": "Hang on, actual vampire bats?"
+      },
+      {
+       "speaker": "Mia",
+       "text": "Actual vampire bats. Researchers found that when they're sick, they interact with fewer of their groupmates."
+      },
+      {
+       "speaker": "Leo",
+       "text": "Huh. Smarter than some of my classmates. But then there's the twist. The team also watched infected bees in cages, and contrary to expectations, those bees socialized more. They touched antennae, they even shared regurgitated food."
+      },
+      {
+       "speaker": "Mia",
+       "text": "Regurgitated, as in, brought back up from the stomach. Enjoy your lunch, everyone."
+      },
+      {
+       "speaker": "Leo",
+       "text": "So why would sick bees get closer?"
+      },
+      {
+       "speaker": "Mia",
+       "text": "The way I read it, it comes down to scale. In a small group, everybody depends on everybody. Losing contact simply costs too much, even when there's a risk of infection."
+      },
+      {
+       "speaker": "Leo",
+       "text": "So it's a trade-off. You accept a bit more danger to maintain communication."
+      },
+      {
+       "speaker": "Mia",
+       "text": "And I totally get it. When our classes went online, my study group was falling apart. So every Wednesday night, we'd switch our cameras on and just eat instant noodles together."
+      },
+      {
+       "speaker": "Leo",
+       "text": "And review your notes?"
+      },
+      {
+       "speaker": "Mia",
+       "text": "Nope. Homework was banned. Just noodles and gossip. It kept us sane."
+      },
+      {
+       "speaker": "Leo",
+       "text": "Okay, real-life test. You wake up with a slight cold. Class or no class?"
+      },
+      {
+       "speaker": "Mia",
+       "text": "I stay home. No debate. My cold could be somebody else's nightmare."
+      },
+      {
+       "speaker": "Leo",
+       "text": "See, I disagree. If it's really mild, I put on a mask, sit in the back row, and keep to myself. Missing class has a cost too."
+      },
+      {
+       "speaker": "Mia",
+       "text": "Hmm. That's your trade-off, I guess. But can we at least agree on this? Email the professor before class, not after."
+      },
+      {
+       "speaker": "Leo",
+       "text": "One hundred percent. Email first, then work out a plan together."
+      },
+      {
+       "speaker": "Mia",
+       "text": "And here's my advice for freshmen. Before midterms hit, choose two sick-day buddies. Two people who'll drop off food or send you their notes when you can't get out of bed."
+      },
+      {
+       "speaker": "Leo",
+       "text": "Everyone needs a Kevin. So if you had to sum up the bees in one line?"
+      },
+      {
+       "speaker": "Mia",
+       "text": "Step back, but don't disappear. Keep your distance to protect the vulnerable, but keep the connection alive."
+      },
+      {
+       "speaker": "Leo",
+       "text": "Step back, but don't disappear. I'm putting that on a T-shirt. Thanks for listening, everybody. Look after yourselves."
+      },
+      {
+       "speaker": "Mia",
+       "text": "And after each other. See you next time!"
+      }
+     ]
+    },
+    {
+     "id": "bilingual",
+     "label": "Bilingual",
+     "label_zh": "中英文雙語版",
+     "desc_zh": "台灣中文與英文穿插，帶出原文重點句",
+     "title": "蜜蜂的社交距離",
+     "audio": "audio/unit1_bilingual.mp3",
+     "transcript": [
+      {
+       "speaker": "Leo",
+       "text": "哈囉大家好，歡迎收聽 Campus Reading Time，我是 Leo。"
+      },
+      {
+       "speaker": "Mia",
+       "text": "我是 Mia。今天要聊的這篇文章很可愛，它說，蜜蜂也會保持社交距離，也就是 social distancing。"
+      },
+      {
+       "speaker": "Leo",
+       "text": "這讓我想到我大一的時候。開學第一週，我就在宿舍得了流感。"
+      },
+      {
+       "speaker": "Mia",
+       "text": "天啊，第一週就中獎。"
+      },
+      {
+       "speaker": "Leo",
+       "text": "對啊。可是我的室友 Kevin 超好的。他每天把一碗熱湯放在我的房門外，傳個訊息給我，然後人就走了，連續五天。"
+      },
+      {
+       "speaker": "Mia",
+       "text": "好溫暖喔。他有保持距離，可是沒有丟下你。其實這就是整篇文章的精神。"
+      },
+      {
+       "speaker": "Leo",
+       "text": "欸，我記得你家有人養蜜蜂？"
+      },
+      {
+       "speaker": "Mia",
+       "text": "我叔叔啦，他在南投養蜂。他每次都提醒我，靠近蜂箱要穿白色，或是淺色的衣服，千萬不要穿黑色，因為蜜蜂看到深色會比較緊張。"
+      },
+      {
+       "speaker": "Leo",
+       "text": "學到了。那文章裡的蜜蜂，到底遇到什麼麻煩？"
+      },
+      {
+       "speaker": "Mia",
+       "text": "是一種很小的蟎，英文叫 mite。它是 parasite，寄生蟲，會吃蜜蜂的器官。課文說，它們 can harbor nasty viruses。這個 harbor 當動詞，就是身上藏著、帶著病毒。"
+      },
+      {
+       "speaker": "Leo",
+       "text": "聽起來就很討厭。那蜜蜂怎麼辦呢？"
+      },
+      {
+       "speaker": "Mia",
+       "text": "義大利的研究團隊發現，年紀比較大、負責出去找食物的蜜蜂，也就是 foragers，會改到蜂巢的外圍跳舞。外圍這個字很重要，periphery。"
+      },
+      {
+       "speaker": "Leo",
+       "text": "Periphery，就是 the outer edge，最外面那一圈。年輕的護士蜂和幼蟲，就留在正中間。"
+      },
+      {
+       "speaker": "Mia",
+       "text": "沒錯，這樣就不會把病傳給牠們。"
+      },
+      {
+       "speaker": "Leo",
+       "text": "我覺得蜂巢很像一間醫院。新生兒寶寶住在最中間的病房，如果有訪客一直咳嗽，就會被擋在大門口。"
+      },
+      {
+       "speaker": "Mia",
+       "text": "這個比喻很好懂耶。然後牠們跳舞，其實是在報路，告訴同伴哪裡有吃的。"
+      },
+      {
+       "speaker": "Leo",
+       "text": "說到這個，我有一次在營隊學蜜蜂跳舞，想帶隊友去餐廳吃飯，結果大家很認真地看完，全部走到停車場去了。"
+      },
+      {
+       "speaker": "Mia",
+       "text": "跟著你會餓死啦！"
+      },
+      {
+       "speaker": "Leo",
+       "text": "真的。另外，在蜂巢中間，蜜蜂也會更認真幫彼此清理，這個動作叫 groom。The infected wild bees also groomed one another more intensely."
+      },
+      {
+       "speaker": "Mia",
+       "text": "Intensely，就是更用力、更密集。因為中間住的是最寶貴的下一代。對了，課文有提到螞蟻、龍蝦跟鳥，可是我最喜歡的例子，課文沒有寫，就是吸血蝙蝠！"
+      },
+      {
+       "speaker": "Leo",
+       "text": "吸血蝙蝠？認真的嗎？"
+      },
+      {
+       "speaker": "Mia",
+       "text": "認真的。研究發現，吸血蝙蝠生病的時候，會減少跟同伴互動。"
+      },
+      {
+       "speaker": "Leo",
+       "text": "好懂事喔。不過這篇研究有一個反轉。關在小籠子裡、被感染的蜜蜂，contrary to expectations，跟大家想的相反，反而更愛社交，還會互碰觸角、分享食物。"
+      },
+      {
+       "speaker": "Mia",
+       "text": "我的理解是這樣。在一個小團體裡面，大家都要靠彼此。如果完全斷了聯絡，代價太高了，所以牠們寧願冒一點風險。"
+      },
+      {
+       "speaker": "Leo",
+       "text": "這就是課文說的 trade-off，有得也有失，要做取捨。"
+      },
+      {
+       "speaker": "Mia",
+       "text": "我很有感覺。之前線上上課的時候，我的讀書小組快要散掉了，所以我們每個星期三晚上，都會打開鏡頭，一起吃泡麵。"
+      },
+      {
+       "speaker": "Leo",
+       "text": "順便討論功課嗎？"
+      },
+      {
+       "speaker": "Mia",
+       "text": "不行，禁止講功課！就是吃麵、聊天，可是真的很療癒。"
+      },
+      {
+       "speaker": "Leo",
+       "text": "好，那我考你。如果只是小感冒，你會去上課嗎？"
+      },
+      {
+       "speaker": "Mia",
+       "text": "不會，我會待在家，I stay home。我不想傳染給別人。"
+      },
+      {
+       "speaker": "Leo",
+       "text": "我跟你不一樣。如果很輕微，我會戴口罩，坐在最後一排。因為缺課也有代價啊。"
+      },
+      {
+       "speaker": "Mia",
+       "text": "好吧，那至少有一件事我們都同意，就是上課之前，先寫信告訴老師。"
+      },
+      {
+       "speaker": "Leo",
+       "text": "同意！Email first，再一起想辦法。"
+      },
+      {
+       "speaker": "Mia",
+       "text": "最後給大一新生一個建議。期中考以前，先找好兩個 sick-day buddies，就是你生病的時候，可以幫你送吃的、借你筆記的兩個朋友。"
+      },
+      {
+       "speaker": "Leo",
+       "text": "每個人都需要一個 Kevin。那如果用一句話，總結蜜蜂教我們的事呢？"
+      },
+      {
+       "speaker": "Mia",
+       "text": "Step back, but don't disappear. 退後一步，可是不要消失。保護比較脆弱的人，也不要忘了保持聯絡。"
+      },
+      {
+       "speaker": "Leo",
+       "text": "Step back, but don't disappear. 我喜歡這句。謝謝大家收聽，我們下次見！"
+      },
+      {
+       "speaker": "Mia",
+       "text": "掰掰，記得照顧自己，也照顧身邊的人喔。"
+      }
+     ]
+    }
+   ],
+   "vocabulary": [
+    {
+     "word": "infected",
+     "pos": "adj.",
+     "ipa": "/ɪnˈfektɪd/",
+     "level": "B2",
+     "zh": "受感染的",
+     "def": "having a disease that can spread to others",
+     "example": "The infected bees danced near the edge of the hive."
+    },
+    {
+     "word": "observe",
+     "pos": "v.",
+     "ipa": "/əbˈzɝːv/",
+     "level": "B2",
+     "zh": "觀察",
+     "def": "to watch something carefully in order to learn about it",
+     "example": "Researchers observed changes in both wild and caged bees."
+    },
+    {
+     "word": "harbor",
+     "pos": "v.",
+     "ipa": "/ˈhɑːrbɚ/",
+     "level": "C1",
+     "zh": "帶有；藏匿",
+     "def": "to carry or hide something harmful inside",
+     "example": "Mites can harbor nasty viruses."
+    },
+    {
+     "word": "threat",
+     "pos": "n.",
+     "ipa": "/θret/",
+     "level": "B2",
+     "zh": "威脅",
+     "def": "something that may cause harm or danger",
+     "example": "Varroa mites are a global threat to honeybees."
+    },
+    {
+     "word": "population",
+     "pos": "n.",
+     "ipa": "/ˌpɑːpjəˈleɪʃən/",
+     "level": "B2",
+     "zh": "族群；人口",
+     "def": "all the animals or people living in one area",
+     "example": "The team studied infected wild populations."
+    },
+    {
+     "word": "intensely",
+     "pos": "adv.",
+     "ipa": "/ɪnˈtensli/",
+     "level": "B2",
+     "zh": "強烈地；密集地",
+     "def": "in a very strong or extreme way",
+     "example": "Bees groomed one another more intensely in the center."
+    },
+    {
+     "word": "interpret",
+     "pos": "v.",
+     "ipa": "/ɪnˈtɝːprɪt/",
+     "level": "B2",
+     "zh": "解讀；詮釋",
+     "def": "to decide what something means",
+     "example": "We interpreted this change as a possible strategy."
+    },
+    {
+     "word": "strategy",
+     "pos": "n.",
+     "ipa": "/ˈstrætədʒi/",
+     "level": "B2",
+     "zh": "策略",
+     "def": "a plan for reaching a goal",
+     "example": "Moving to the edge is a strategy to limit the spread."
+    },
+    {
+     "word": "contrary to",
+     "pos": "phr.",
+     "ipa": "/ˈkɑːntreri tə/",
+     "level": "B2",
+     "zh": "與……相反",
+     "def": "in a way that is opposite to something",
+     "example": "Contrary to expectations, the caged bees socialized more."
+    },
+    {
+     "word": "engage in",
+     "pos": "phr. v.",
+     "ipa": "/ɪnˈɡeɪdʒ ɪn/",
+     "level": "B2",
+     "zh": "從事；參與",
+     "def": "to take part in an activity",
+     "example": "The infected bees engaged in more socializing."
+    },
+    {
+     "word": "trade-off",
+     "pos": "n.",
+     "ipa": "/ˈtreɪd ɑːf/",
+     "level": "B2+",
+     "zh": "取捨",
+     "def": "a situation in which you accept a loss in order to gain something",
+     "example": "There is a trade-off between safety and communication."
+    },
+    {
+     "word": "maintain",
+     "pos": "v.",
+     "ipa": "/meɪnˈteɪn/",
+     "level": "B2",
+     "zh": "維持",
+     "def": "to make something continue",
+     "example": "Even sick bees need to maintain communication."
+    },
+    {
+     "word": "costly",
+     "pos": "adj.",
+     "ipa": "/ˈkɑːstli/",
+     "level": "B2+",
+     "zh": "代價高的",
+     "def": "causing a big loss or problem; expensive",
+     "example": "Social distancing may be too costly within a small group."
+    },
+    {
+     "word": "periphery",
+     "pos": "n.",
+     "ipa": "/pəˈrɪfɚi/",
+     "level": "C1",
+     "zh": "外圍；邊緣",
+     "def": "the outer edge of an area",
+     "example": "Foragers performed their dances near the periphery."
+    },
+    {
+     "word": "forager",
+     "pos": "n.",
+     "ipa": "/ˈfɔːrɪdʒɚ/",
+     "level": "主題詞",
+     "zh": "採集者；採集蜂",
+     "def": "a person or animal that searches for food",
+     "example": "Older foragers show other bees where to find food."
+    },
+    {
+     "word": "groom",
+     "pos": "v.",
+     "ipa": "/ɡruːm/",
+     "level": "主題詞",
+     "zh": "（動物）理毛、清潔",
+     "def": "to clean dirt and parasites from the body",
+     "example": "Bees groom each other to remove mites."
+    },
+    {
+     "word": "parasite",
+     "pos": "n.",
+     "ipa": "/ˈperəsaɪt/",
+     "level": "主題詞",
+     "zh": "寄生蟲",
+     "def": "a living thing that lives on another and takes food from it",
+     "example": "The mite is a parasite that feeds on bees."
+    },
+    {
+     "word": "cohort",
+     "pos": "n.",
+     "ipa": "/ˈkoʊhɔːrt/",
+     "level": "C1",
+     "zh": "同齡群體",
+     "def": "a group of the same age that grows up or studies together",
+     "example": "Distancing is difficult within the same cohort."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "U1-Q01",
+     "type": "anchor",
+     "anchor_id": "U1-A1",
+     "question": "How did Kevin help Leo when Leo had the flu?",
+     "options": [
+      "He cooked with Leo in the dorm kitchen.",
+      "He left hot soup outside Leo's door and sent a message.",
+      "He took Leo to see a doctor near the campus.",
+      "He moved out and lent Leo his room for five days."
+     ],
+     "answer": 1,
+     "explanation_en": "Kevin put hot soup outside the door, messaged Leo, and walked away, so he helped from a safe distance.",
+     "explanation_zh": "Kevin 每天把熱湯放在門外、傳訊息後就離開，既保持距離又照顧到 Leo。"
+    },
+    {
+     "id": "U1-Q02",
+     "type": "anchor",
+     "anchor_id": "U1-A2",
+     "question": "What does Mia's uncle tell visitors to do near his beehives?",
+     "options": [
+      "Wear white or light-colored clothes.",
+      "Wear black clothes and walk slowly.",
+      "Bring some sugar water for the older bees.",
+      "Visit only in the early morning."
+     ],
+     "answer": 0,
+     "explanation_en": "Her uncle in Nantou says to wear white or a light color and never black.",
+     "explanation_zh": "Mia 在南投養蜂的叔叔提醒訪客穿白色或淺色衣服，不要穿黑色。"
+    },
+    {
+     "id": "U1-Q03",
+     "type": "anchor",
+     "anchor_id": "U1-A3",
+     "question": "What place does Leo compare a beehive to?",
+     "options": [
+      "A night market",
+      "An airport",
+      "A school library",
+      "A hospital"
+     ],
+     "answer": 3,
+     "explanation_en": "He says the babies stay in the middle, and visitors with a cough are stopped at the front door.",
+     "explanation_zh": "Leo 把蜂巢比喻成醫院：寶寶在正中間，咳嗽的訪客留在大門口。"
+    },
+    {
+     "id": "U1-Q04",
+     "type": "anchor",
+     "anchor_id": "U1-A4",
+     "question": "What happened when Leo danced like a bee at camp?",
+     "options": [
+      "His team found the cafeteria very quickly.",
+      "Nobody wanted to follow his dance.",
+      "His team ended up in the parking lot.",
+      "He hurt his foot and had to sit down."
+     ],
+     "answer": 2,
+     "explanation_en": "He wanted to lead his team to the cafeteria, but they all went to the parking lot.",
+     "explanation_zh": "Leo 想用跳舞帶隊友去餐廳，結果大家走到停車場。"
+    },
+    {
+     "id": "U1-Q05",
+     "type": "anchor",
+     "anchor_id": "U1-A5",
+     "question": "Which animal does Mia add that is not in the reading, and what does it do when it is sick?",
+     "options": [
+      "Dolphins; they swim alone and eat less food at night.",
+      "Vampire bats; they spend less time with other bats.",
+      "Elephants; they walk behind the group.",
+      "Black ants; they stay outside the nest."
+     ],
+     "answer": 1,
+     "explanation_en": "Mia says that sick vampire bats have less contact with their groupmates.",
+     "explanation_zh": "Mia 補充的例子是吸血蝙蝠，生病時會減少和同伴互動。"
+    },
+    {
+     "id": "U1-Q06",
+     "type": "anchor",
+     "anchor_id": "U1-A6",
+     "question": "What did Mia's study group do online every Wednesday night?",
+     "options": [
+      "They reviewed their notes for exams.",
+      "They watched films about animals.",
+      "They planned a trip to see bees.",
+      "They ate instant noodles with their cameras on."
+     ],
+     "answer": 3,
+     "explanation_en": "They ate noodles and talked. Homework was not allowed.",
+     "explanation_zh": "他們每週三晚上開鏡頭一起吃泡麵聊天，而且禁止談功課。"
+    },
+    {
+     "id": "U1-Q07",
+     "type": "anchor",
+     "anchor_id": "U1-A7",
+     "question": "Mia and Leo have different ideas about going to class with a small cold. What do they both agree on?",
+     "options": [
+      "Students should email the teacher before class.",
+      "Students should always wear a mask on campus.",
+      "Students should stay home until they feel much better.",
+      "Students should sit near an open window."
+     ],
+     "answer": 0,
+     "explanation_en": "Mia stays home and Leo wears a mask in the back row, but both say to email the teacher first.",
+     "explanation_zh": "Mia 主張待在家，Leo 主張戴口罩坐最後一排；兩人的共識是上課前先寫信告訴老師。"
+    },
+    {
+     "id": "U1-Q08",
+     "type": "anchor",
+     "anchor_id": "U1-A8",
+     "question": "What does Mia tell new students to do before midterms?",
+     "options": [
+      "Get a flu shot at the health center.",
+      "Move to a quieter dorm room.",
+      "Find two sick-day buddies.",
+      "Start a new study group online."
+     ],
+     "answer": 2,
+     "explanation_en": "Sick-day buddies are two people who can bring you food or share notes when you are sick.",
+     "explanation_zh": "Mia 建議期中考前先找好兩位「生病夥伴」，生病時可以送食物或借筆記。"
+    },
+    {
+     "id": "U1-Q09",
+     "type": "interpretation",
+     "anchor_id": "U1-M1",
+     "question": "How does Mia explain why the sick bees in cages stayed close to each other?",
+     "options": [
+      "They were too weak to move away.",
+      "In a small group, losing contact costs too much.",
+      "They could not tell which of the other bees were sick.",
+      "The cages were colder than the hive."
+     ],
+     "answer": 1,
+     "explanation_en": "She thinks that in a small group everyone depends on everyone, so contact is worth the risk.",
+     "explanation_zh": "Mia 認為在小團體裡大家互相依賴，失去聯絡的代價太高，所以寧願冒一點風險。"
+    },
+    {
+     "id": "U1-Q10",
+     "type": "interpretation",
+     "anchor_id": "U1-M2",
+     "question": "Which sentence is the hosts' final message?",
+     "options": [
+      "Work alone, and work faster.",
+      "Follow the oldest member of the group.",
+      "Stay close, even when you are sick.",
+      "Step back, but don't disappear."
+     ],
+     "answer": 3,
+     "explanation_en": "Keep your distance to protect weaker people, but stay in touch with your friends.",
+     "explanation_zh": "兩人的結論是「退後一步，但不要消失」：保持距離保護脆弱的人，同時維持聯絡。"
+    }
+   ]
+  }
+ ]
+}

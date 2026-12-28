@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Reading Time｜大一英文課後聽力</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23163a40'/%3E%3Cpath d='M9 13v6M14 9v14M19 12v8M24 14v4' stroke='%23ffc04d' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/student.css">
+</head>
+<body data-view="loading">
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <div class="brand">Campus Reading Time <span>大一英文課後聽力</span></div>
+      <div class="who" id="who" hidden>
+        <span id="whoName"></span>
+        <button type="button" class="btn-text" id="switchStudent">切換學生</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="view-loading" class="view"><p class="muted">載入中…</p></section>
+
+    <section id="view-login" class="view" hidden>
+      <form class="card login" id="loginForm" novalidate>
+        <h1>先聽 Podcast，再做測驗</h1>
+        <p class="muted" id="loginNote">輸入學號與姓名，老師會用這份資料登記成績，請確認沒有打錯。</p>
+        <p class="notice" id="trialNote" hidden>目前是試用版：聆聽紀錄和分數只會留在這台裝置，不會傳給老師，也不算正式成績。</p>
+        <label for="sid">學號</label>
+        <input id="sid" name="sid" autocomplete="username" autocapitalize="characters" spellcheck="false" maxlength="20" required>
+        <label for="sname">姓名</label>
+        <input id="sname" name="sname" autocomplete="name" maxlength="30" required>
+        <p class="form-error" id="loginError" role="alert" hidden></p>
+        <button class="btn primary" type="submit">開始聆聽</button>
+      </form>
+    </section>
+
+    <section id="view-listen" class="view" hidden>
+      <div class="unit-tabs" id="unitTabs" role="group" aria-label="選擇單元"></div>
+      <div class="listen-grid">
+        <div class="card player-card">
+          <p class="eyebrow" id="unitMeta"></p>
+          <h1 id="unitTitle"></h1>
+          <p class="muted" id="unitTitleZh"></p>
+          <div class="versions" id="versionList" role="group" aria-label="選擇版本"></div>
+          <div class="player" id="player">
+            <audio id="audio" preload="metadata"></audio>
+            <p class="notice" id="audioNotice" role="status" hidden></p>
+            <div class="controls">
+              <button type="button" class="btn back10" id="back10">↺ 倒退 10 秒</button>
+              <button type="button" class="round big" id="playBtn" aria-label="播放"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="playIcon" d="M8 5l11 7-11 7z"/></svg></button>
+              <div class="time"><span id="tNow">0:00</span> / <span id="tDur">--:--</span></div>
+            </div>
+            <input type="range" id="seek" min="0" max="1000" value="0" step="1" aria-label="播放位置">
+            <div class="coverage" aria-hidden="true"><svg id="coverageSvg" width="100%" height="10"></svg></div>
+            <div class="coverage-text"><span>已聽過的段落</span><b id="covText">有效完播率 0%</b></div>
+            <p class="hint">拖曳快轉可以跳到別處，但沒聽過的段落不會算進完播率。</p>
+          </div>
+        </div>
+
+        <aside class="side">
+          <div class="card quiz-gate" id="quizGate"></div>
+          <div class="card supp-entry">
+            <h2>補充資料</h2>
+            <p class="muted">逐字稿與重點單字表。打開時音檔會暫停；查閱時間會留下紀錄，老師看得到。</p>
+            <button type="button" class="btn" id="openSupp">查看補充資料</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="view-supplement" class="view" hidden aria-labelledby="suppTitle">
+      <div class="supp-head">
+        <div><p class="eyebrow">補充資料</p><h1 id="suppTitle"></h1></div>
+        <button type="button" class="btn primary" id="closeSupp">關閉，返回聽力練習</button>
+      </div>
+      <p class="notice">查閱期間音檔已暫停。關閉補充資料後才能繼續播放。</p>
+      <div class="supp-grid">
+        <article class="card"><h2>逐字稿<span id="suppVersion"></span></h2><div id="transcript" class="transcript"></div></article>
+        <article class="card"><h2>重點單字</h2><div id="vocab" class="vocab"></div></article>
+      </div>
+    </section>
+
+    <section id="view-quiz" class="view" hidden aria-labelledby="quizTitle"></section>
+  </main>
+
+  <footer class="wrap foot"><span id="syncState"></span><span>Podcast 音檔由 AI 語音合成，主持人與個人經歷為教學情境設計。</span></footer>
+
+  <dialog id="confirmDlg" class="dlg"><form method="dialog"><p id="confirmText"></p><div class="dlg-btns"><button class="btn" value="no">取消</button><button class="btn primary" value="yes" id="confirmYes">確定</button></div></form></dialog>
+
+  <script src="config.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/student.js"></script>
+</body>
+</html>

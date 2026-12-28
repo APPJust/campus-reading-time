@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>教師儀表板｜Campus Reading Time</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23163a40'/%3E%3Cpath d='M9 23v-7M16 23V9M23 23v-10' stroke='%23ffc04d' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/teacher.css">
+</head>
+<body>
+  <header class="topbar"><div class="wrap topbar-in">
+    <div class="brand">教師儀表板 <span>Campus Reading Time</span></div>
+    <button type="button" class="btn-text" id="logout" hidden>登出</button>
+  </div></header>
+
+  <main class="wrap">
+    <section id="login">
+      <form class="card login" id="pinForm">
+        <h1>教師登入</h1>
+        <p class="muted" id="modeNote"></p>
+        <label for="pin">教師密碼</label>
+        <input type="password" id="pin" autocomplete="current-password" required>
+        <p class="form-error" id="pinError" role="alert" hidden></p>
+        <button class="btn primary" type="submit" id="pinBtn">進入儀表板</button>
+      </form>
+    </section>
+
+    <section id="dash" hidden>
+      <div class="toolbar">
+        <div class="seg" id="unitFilter" role="group" aria-label="篩選單元"></div>
+        <div class="tools">
+          <button type="button" class="btn" id="demoBtn" hidden></button>
+          <button type="button" class="btn" id="refresh">重新整理</button>
+          <button type="button" class="btn primary" id="exportCsv">匯出記分總表 CSV</button>
+        </div>
+      </div>
+      <p class="status" id="status" role="status"></p>
+
+      <div class="kpis" id="kpis"></div>
+
+      <div class="card table-card">
+        <div class="table-head">
+          <h2>學生名單與成績</h2>
+          <input type="search" id="search" placeholder="搜尋學號或姓名" aria-label="搜尋學號或姓名">
+          <div class="seg" id="quickFilter" role="group" aria-label="快速篩選"></div>
+        </div>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="學生成績表，可左右捲動">
+          <table><thead id="thead"></thead><tbody id="tbody"></tbody></table>
+        </div>
+        <p class="muted table-foot" id="rowCount"></p>
+      </div>
+
+      <div id="items"></div>
+    </section>
+  </main>
+
+  <dialog id="drawer" class="drawer" aria-labelledby="drawerTitle"><div id="drawerBody"></div></dialog>
+  <div id="tip" class="tip" hidden></div>
+
+  <script src="config.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/demo.js"></script>
+  <script src="js/teacher.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "unit1_basic_slow": {
+    "file": "unit1_basic_slow.mp3",
+    "duration": 295.79,
+    "placeholder": false,
+    "model_id": "eleven_v4",
+    "generated_at": "2026-12-28T16:43:20+08:00"
+  },
+  "unit1_natural_b2": {
+    "file": "unit1_natural_b2.mp3",
+    "duration": 286.94,
+    "placeholder": false,
+    "model_id": "eleven_v4",
+    "generated_at": "2026-12-28T21:50:53+08:00"
+  },
+  "unit1_bilingual": {
+    "file": "unit1_bilingual.mp3",
+    "duration": 241.6,
+    "placeholder": false,
+    "model_id": "eleven_v4",
+    "generated_at": "2026-12-28T21:52:13+08:00"
+  }
+}
