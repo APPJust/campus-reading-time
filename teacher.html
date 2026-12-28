@@ -57,6 +57,12 @@
   </main>
 
   <dialog id="drawer" class="drawer" aria-labelledby="drawerTitle"><div id="drawerBody"></div></dialog>
+  <dialog id="delDlg" class="dlg" aria-labelledby="delTitle">
+    <h2 id="delTitle">刪除紀錄</h2>
+    <div id="delText"></div>
+    <p class="form-error" id="delError" role="alert" hidden></p>
+    <div class="dlg-btns"><button type="button" class="btn" id="delCancel" autofocus>取消</button><button type="button" class="btn danger" id="delOk">刪除</button></div>
+  </dialog>
   <div id="tip" class="tip" hidden></div>
 
   <script src="config.js"></script>

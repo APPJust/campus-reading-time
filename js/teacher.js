@@ -169,6 +169,8 @@
   }
 
   // ---------- 詳細抽屜 ----------
+  /* 同一學號出現不同姓名，多半是別人打錯學號，標出來讓老師判斷要刪哪一筆 */
+  const nameTag = (g, r) => { const n = String(r.student_name || ""); return n && n !== g.name ? `<span class="tag other-name">填的姓名：${esc(n)}</span>` : ""; };
   function openDrawer(key) {
     const g = groups.find((x) => x.key === key);
     if (!g) return;
@@ -178,18 +180,58 @@
       <div class="d-head"><div><p class="eyebrow">${esc(u.label)}・${esc(u.title_zh)}</p><h2 id="drawerTitle">${esc(g.name)}（${esc(g.sid)}）</h2></div><button type="button" class="btn" id="closeDrawer">關閉</button></div>
       <p class="d-sum">首次正式 ${badge(g.official)} ${suppBadge(g)} <span>最高有效完播率 ${Math.round(g.pct)}%</span></p>
       <h3>聆聽紀錄</h3>
-      ${logs.length ? `<ol class="timeline">${logs.map((l) => `<li><p><b>${esc(versionLabel(l.version))}</b><time>${when(l.timestamp)}</time></p>
-        <dl><div><dt>有效聆聽</dt><dd>${mmss(l.effective_seconds)}</dd></div><div><dt>完播率</dt><dd>${Math.round(l.completion_pct)}%</dd></div><div><dt>播放</dt><dd>${esc(l.play_count)} 次</dd></div><div><dt>倒退</dt><dd>${esc(l.rewind_count)} 次</dd></div><div><dt>補充資料</dt><dd>${yes(l.supplement_opened) ? "停留 " + mmss(l.supplement_seconds) : "未開啟"}</dd></div></dl></li>`).join("")}</ol>` : `<p class="muted">沒有聆聽紀錄。</p>`}
+      ${logs.length ? `<ol class="timeline">${logs.map((l) => `<li><p><b>${esc(versionLabel(l.version))}</b>${nameTag(g, l)}<time>${when(l.timestamp)}</time></p>
+        <dl><div><dt>有效聆聽</dt><dd>${mmss(l.effective_seconds)}</dd></div><div><dt>完播率</dt><dd>${Math.round(l.completion_pct)}%</dd></div><div><dt>播放</dt><dd>${esc(l.play_count)} 次</dd></div><div><dt>倒退</dt><dd>${esc(l.rewind_count)} 次</dd></div><div><dt>補充資料</dt><dd>${yes(l.supplement_opened) ? "停留 " + mmss(l.supplement_seconds) : "未開啟"}</dd></div></dl>${online ? `<button type="button" class="btn-text del" data-log="${esc(l.log_id)}">刪除這筆聆聽紀錄</button>` : ""}</li>`).join("")}</ol>` : `<p class="muted">沒有聆聽紀錄。</p>`}
       <h3>測驗紀錄</h3>
-      ${g.attempts.length ? g.attempts.map((a, i) => `<details class="attempt" ${i === 0 ? "open" : ""}><summary>第 ${esc(a.attempt_number)} 次 ${badge(a.score)} <span>${a.attempt_type === "official_first" ? "首次正式" : "重做練習"}</span><time>${when(a.timestamp)}</time></summary>
+      ${g.attempts.length ? g.attempts.map((a, i) => `<details class="attempt" ${i === 0 ? "open" : ""}><summary>第 ${esc(a.attempt_number)} 次 ${badge(a.score)} <span>${a.attempt_type === "official_first" ? "首次正式" : "重做練習"}</span>${nameTag(g, a)}<time>${when(a.timestamp)}</time></summary>
         <p class="muted">作答時最高完播：${esc(versionLabel(a.version))} ${Math.round(a.completion_pct)}%</p>
         <ul class="per-q">${u.quiz.map((q, k) => {
           const x = a.answers.find((y) => y.id === q.id);
           return `<li class="${x && x.correct ? "ok" : "ng"}"><b>${x && x.correct ? "✓" : "✗"} ${k + 1}</b><span>${esc(q.question)}${x && x.correct ? "" : `<small>選了：${x && q.options[x.choice] ? LETTERS[x.choice] + ". " + esc(q.options[x.choice]) : "—"}<br>正解：${LETTERS[q.answer]}. ${esc(q.options[q.answer])}</small>`}</span></li>`;
-        }).join("")}</ul></details>`).join("") : `<p class="muted">還沒有作答。</p>`}`;
+        }).join("")}</ul>${online ? `<button type="button" class="btn-text del" data-attempt="${esc(a.attempt_id)}">刪除這次作答</button>` : ""}</details>`).join("") : `<p class="muted">還沒有作答。</p>`}
+      ${online ? `<div class="del-all"><button type="button" class="btn danger" id="delAll">刪除這位學生的 ${esc(u.label)} 全部紀錄</button><p class="muted">適合用在測試資料，或整份打錯學號的紀錄。</p></div>` : ""}`;
     $("#closeDrawer").addEventListener("click", () => $("#drawer").close());
-    $("#drawer").showModal();
+    $$("#drawerBody [data-log]").forEach((b) => b.addEventListener("click", () => askDelete(g, g.logs.filter((l) => l.log_id === b.dataset.log), [])));
+    $$("#drawerBody [data-attempt]").forEach((b) => b.addEventListener("click", () => askDelete(g, [], g.attempts.filter((a) => a.attempt_id === b.dataset.attempt))));
+    if (online) $("#delAll").addEventListener("click", () => askDelete(g, g.logs, g.attempts));
+    if (!$("#drawer").open) $("#drawer").showModal();
     $("#drawer").scrollTop = 0;
+  }
+
+  // ---------- 刪除紀錄（只有接上後端才有；後端會先備份再刪） ----------
+  let deleting = null;
+  function askDelete(g, logs, attempts) {
+    deleting = { g, logs, attempts };
+    const left = g.attempts.filter((a) => !attempts.includes(a));
+    const items = [logs.length && `聆聽紀錄 ${logs.length} 筆`, attempts.length && `作答 ${attempts.length} 次（${attempts.map((a) => a.score + " 分").join("、")}）`].filter(Boolean);
+    const all = Array.from(new Set(logs.concat(attempts).map((r) => String(r.student_name || "")).filter(Boolean)));
+    const names = all.some((n) => n !== g.name) ? all : [];
+    const next = attempts.includes(g.first) && left.length ? `<p><b>注意：</b>刪掉的包含首次正式成績。刪除後，正式成績會改成下一次作答的 <b>${left[0].score} 分</b>。</p>` : "";
+    $("#delText").innerHTML = `<p><b>${esc(g.name)}（${esc(g.sid)}）・${esc(unitOf(g.unit).label)}</b></p><p>要刪除：${items.join("、")}</p>${names.length ? `<p>這些紀錄填的姓名：<b>${names.map(esc).join("、")}</b></p>` : ""}${next}<p class="muted">刪掉的資料會移到試算表的 Deleted_Logs、Deleted_Quiz，刪錯時可以從那裡找回。</p>`;
+    $("#delError").hidden = true;
+    $("#delOk").textContent = "刪除";
+    $("#delDlg").showModal();
+  }
+  async function doDelete() {
+    const { g, logs, attempts } = deleting;
+    $("#delOk").disabled = $("#delCancel").disabled = true;
+    $("#delOk").textContent = "刪除中…";
+    let err = "";
+    try {
+      const res = await fetch(cfg.TRACKING_ENDPOINT, {
+        method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify({ kind: "delete_records", pin, student_id: g.sid, unit: g.unit, log_ids: logs.map((l) => l.log_id), attempt_ids: attempts.map((a) => a.attempt_id) })
+      });
+      const reply = await res.json();
+      if (!reply.ok) err = reply.error === "INVALID_PAYLOAD" ? "後端還是舊版，不支援刪除。請先把新版程式貼到 Apps Script，再部署新版本。" : ERRORS[reply.error] || "後端發生錯誤，請按重新整理，確認資料有沒有刪除。";
+    } catch (e) { err = "連線中斷，不確定有沒有刪除成功。請按重新整理確認。"; }
+    $("#delOk").disabled = $("#delCancel").disabled = false;
+    $("#delOk").textContent = "刪除";
+    if (err) { $("#delError").textContent = err; $("#delError").hidden = false; return; }
+    $("#delDlg").close();
+    const failed = await reload();
+    if (!failed && groups.some((x) => x.key === g.key)) openDrawer(g.key); else $("#drawer").close();
+    $("#status").textContent = `已刪除 ${g.name}（${g.sid}）的紀錄。` + $("#status").textContent;
   }
 
   // ---------- CSV ----------
@@ -283,6 +325,9 @@
     renderItems();
     $(`[data-item="${b.dataset.item}"]`).focus();
   });
+  $("#delCancel").addEventListener("click", () => $("#delDlg").close());
+  $("#delOk").addEventListener("click", doDelete);
+  $("#delDlg").addEventListener("cancel", (e) => { if ($("#delOk").disabled) e.preventDefault(); });
   $("#drawer").addEventListener("click", (e) => { if (e.target === e.currentTarget) e.currentTarget.close(); });
   document.addEventListener("pointermove", (e) => {
     const t = e.target.closest && e.target.closest("[data-tip]"), tip = $("#tip");

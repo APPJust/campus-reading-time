@@ -342,7 +342,7 @@
     box.innerHTML = `
       <div class="card result">
         <div class="score"><b>${attempt.score}</b><span>／100 分</span></div>
-        <div><p class="eyebrow">${esc(unit.label)}・${isPending(attempt) ? "成績上傳中" : App.online && !attempt.synced ? "試用時的作答（不計分）" : attempt.attempt_type === "official_first" ? "首次正式成績" : "第 " + attempt.attempt_number + " 次作答（練習）"}</p>
+        <div><p class="eyebrow">${esc(unit.label)}・${isPending(attempt) ? "成績上傳中" : App.online && !attempt.synced ? "試用時的作答（不計分）" : attempt.attempt_type === "deleted" ? "這次作答已由老師刪除" : attempt.attempt_type === "official_first" ? "首次正式成績" : "第 " + attempt.attempt_number + " 次作答（練習）"}</p>
           <h1 id="quizTitle">答對 ${attempt.correct_count}／${unit.quiz.length} 題</h1>
           ${historyLine(unit.id)}
           <div class="result-btns"><button type="button" class="btn primary" id="retry">再練習一次</button><button type="button" class="btn" id="toListen">回聽力練習</button></div></div>

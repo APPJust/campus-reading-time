@@ -84,6 +84,13 @@ tbody tr[data-key]:hover { background: #f4f8fd; }
 .per-q .ok b { color: var(--good); } .per-q .ng b { color: var(--bad); }
 .per-q small { display: block; color: var(--ink-2); }
 
+.tag.other-name { background: var(--accent-soft); color: var(--ink) !important; }
+.btn.danger { background: var(--bad); border-color: var(--bad); color: #fff; }
+.btn.danger:hover:not(:disabled) { filter: brightness(.88); }
+.btn-text.del { color: var(--bad); font-size: .9rem; min-height: 44px; }
+.del-all { margin-top: 26px; padding-top: 16px; border-top: 1px solid var(--line); }
+#delText p { margin: 10px 0 0; }
+
 .tip { position: fixed; z-index: 9; background: var(--ink); color: #fff; padding: 6px 10px; border-radius: 8px; font-size: .86rem; pointer-events: none; }
 
 @media (max-width: 980px) { .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
