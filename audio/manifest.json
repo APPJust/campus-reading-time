@@ -19,5 +19,26 @@
     "placeholder": false,
     "model_id": "eleven_v4",
     "generated_at": "2026-12-28T21:52:13+08:00"
+  },
+  "unit3_basic_slow": {
+    "file": "unit3_basic_slow.mp3",
+    "duration": 315.88,
+    "placeholder": false,
+    "model_id": "eleven_v4",
+    "generated_at": "2026-12-29T20:29:50+08:00"
+  },
+  "unit3_natural_b2": {
+    "file": "unit3_natural_b2.mp3",
+    "duration": 296.94,
+    "placeholder": false,
+    "model_id": "eleven_v4",
+    "generated_at": "2026-12-29T20:34:06+08:00"
+  },
+  "unit3_bilingual": {
+    "file": "unit3_bilingual.mp3",
+    "duration": 244.0,
+    "placeholder": false,
+    "model_id": "eleven_v4",
+    "generated_at": "2026-12-29T20:33:34+08:00"
   }
 }

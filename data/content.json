@@ -836,6 +836,829 @@
      "explanation_zh": "兩人的結論是「退後一步，但不要消失」：保持距離保護脆弱的人，同時維持聯絡。"
     }
    ]
+  },
+  {
+   "id": "unit3",
+   "label": "Unit 3",
+   "title": "Massively Reducing Food Waste Could Feed the World",
+   "title_zh": "大幅減少食物浪費，就能餵飽全世界",
+   "accent": "UK",
+   "accent_zh": "英式英語",
+   "theme": "leaf",
+   "hosts": {
+    "female": "Sophie",
+    "male": "Oliver"
+   },
+   "summary_en": "The world wastes 30 to 40% of the food produced for people, while more than 800 million go hungry every day. If current trends continue, huge areas of forest and grassland will become farmland by 2050. Researchers at Project Drawdown argue for another path: basic changes in how we produce and consume food could feed everyone without using more land. If enough people join in, waste could fall from 40% to 20%, or even 10%.",
+   "summary_zh": "全球有三到四成供人食用的食物遭到浪費，同時每天有超過八億人挨餓。若維持現況，2050 年前將有大片森林與草原變成農地。Project Drawdown 的研究指出另一條路：只要調整食物的生產與消費方式，不必增加土地也能餵飽全世界。如果有足夠多的人參與，浪費比例可從 40% 降到 20%，甚至 10%。",
+   "versions": [
+    {
+     "id": "basic_slow",
+     "label": "Basic Slow",
+     "label_zh": "基礎慢速版",
+     "desc_zh": "全英文，CEFR A2–B1，短句、慢速",
+     "title": "Save the Third Bag",
+     "audio": "audio/unit3_basic_slow.mp3",
+     "transcript": [
+      {
+       "speaker": "Sophie",
+       "text": "Hello, and welcome to Campus Reading Time. I'm Sophie."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "And I'm Oliver. Today, we are talking about food... and about the food we throw away."
+      },
+      {
+       "speaker": "Sophie",
+       "text": "Oliver, be honest. Do you waste food?"
+      },
+      {
+       "speaker": "Oliver",
+       "text": "Yes, I do. Last month, I bought a big bag of spinach. I wanted to make a green smoothie every morning. My plan lasted two days."
+      },
+      {
+       "speaker": "Sophie",
+       "text": "Only two days? And the spinach?"
+      },
+      {
+       "speaker": "Oliver",
+       "text": "I forgot it in the fridge. Two weeks later, it was green water."
+      },
+      {
+       "speaker": "Sophie",
+       "text": "Oh dear. Well, you are not alone. The reading starts with a picture. You go to the market. You buy three bags of food. Then, at your front door, you throw one bag away."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "That sounds crazy. It is like buying three bubble teas, and pouring one into the sink."
+      },
+      {
+       "speaker": "Sophie",
+       "text": "Nobody would do that! But the world does it with food. About thirty to forty percent of our food is never eaten."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "And more than eight hundred million people are hungry every day. That makes me feel very sad."
+      },
+      {
+       "speaker": "Sophie",
+       "text": "Me too. The reading uses the word anguish. It means deep pain and sadness. I felt that at my old job."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "What was your job?"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "At university, I worked in a bakery. Every night, we threw away two big bags of bread. It was still good bread."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "Every night? That's terrible."
+      },
+      {
+       "speaker": "Sophie",
+       "text": "So I talked to my manager. After that, we gave the bread to a student hostel near the shop."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "Well done! Now, food waste is also bad for the Earth, right?"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "Yes. If nothing changes, the world will need much more food by twenty fifty. So people will cut down forests to make new farms. That land would be bigger than India."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "Bigger than India! And food waste already makes about eight percent of the world's greenhouse gases. These gases make the Earth warmer."
+      },
+      {
+       "speaker": "Sophie",
+       "text": "But there is good news. A group called Project Drawdown studied this problem. They say we can feed everyone, and we don't need more land. We just need to waste less, and grow food in better ways."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "I have a small way to help. Here in Taiwan, I go to the convenience store in the evening. I buy rice balls that are close to their date. They are still safe, and I get a discount."
+      },
+      {
+       "speaker": "Sophie",
+       "text": "So you save food, and you save money?"
+      },
+      {
+       "speaker": "Oliver",
+       "text": "Yes. Rice balls are my favourite dinner now."
+      },
+      {
+       "speaker": "Sophie",
+       "text": "I do something at home. I live with three other people. In our fridge, we have a blue box. On the box, it says, \"Eat Me First.\""
+      },
+      {
+       "speaker": "Oliver",
+       "text": "Eat Me First? What goes in the blue box?"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "Food that will go bad soon. Old bananas, half an onion, some milk. Anyone can take it."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "That's clever. My grandmother has a good idea, too. Every Sunday, she takes all the old vegetables, and she makes soup. She calls it everything soup."
+      },
+      {
+       "speaker": "Sophie",
+       "text": "Everything soup! Is it good?"
+      },
+      {
+       "speaker": "Oliver",
+       "text": "It is different every week. But yes, it is usually very good."
+      },
+      {
+       "speaker": "Sophie",
+       "text": "Now, let's look at the chart in the reading. Today, forty percent of food is wasted. If half of the world changes, we can cut that to twenty percent. If three quarters of the world changes, only ten percent."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "So is there a new machine in the ten percent plan?"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "No! That is what I love. It is the same plan. We just need more people, not more magic."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "But who should change first? I think supermarkets and restaurants. They are big, so they waste a lot."
+      },
+      {
+       "speaker": "Sophie",
+       "text": "I don't agree. I think it starts with our own habits. What we buy, and what we eat."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "Hmm. Can we do both? We could ask the student canteen to sell a smaller portion of rice."
+      },
+      {
+       "speaker": "Sophie",
+       "text": "Yes! A smaller portion of rice. The canteen changes, and we change, too. I agree with that."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "Do you have some advice for new students?"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "Yes. It takes five seconds. Before you go shopping, take a photo of your fridge. Then look at it before you shop, and don't buy the same things again."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "If I had a photo, I would remember my spinach! So, the reading says we should be solutionists. What does that mean?"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "For me, it means this. Don't wait for a perfect plan. Make one small choice at a time."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "One small choice at a time. And together, we can save that third bag. Thank you for listening!"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "Goodbye, everyone. And please, check your fridge tonight!"
+      }
+     ]
+    },
+    {
+     "id": "natural_b2",
+     "label": "Natural B2",
+     "label_zh": "自然聊天版",
+     "desc_zh": "全英文，CEFR B2，自然語速",
+     "title": "More People, Not More Magic",
+     "audio": "audio/unit3_natural_b2.mp3",
+     "transcript": [
+      {
+       "speaker": "Sophie",
+       "text": "Hello, and welcome back to Campus Reading Time. I'm Sophie."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "And I'm Oliver. Today it's food waste, and I'm afraid I have to start with a confession."
+      },
+      {
+       "speaker": "Sophie",
+       "text": "Oh, go on then."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "Last month I bought an enormous bag of spinach, because I'd decided I was going to be a green smoothie person. That lasted exactly two days."
+      },
+      {
+       "speaker": "Sophie",
+       "text": "And the rest of the spinach?"
+      },
+      {
+       "speaker": "Oliver",
+       "text": "I found it at the back of the fridge a fortnight later. It had basically turned into green water."
+      },
+      {
+       "speaker": "Sophie",
+       "text": "Well, the article would say you're fairly typical. It opens with this image. You leave the market with three full bags of groceries, and before you step through your door, you chuck one of them in the bin."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "Which sounds ridiculous. It's like buying three bubble teas and pouring one straight down the sink."
+      },
+      {
+       "speaker": "Sophie",
+       "text": "People would stare at you! But collectively, so all of us together, that's what we're doing. Thirty to forty percent of food intended for human consumption never gets eaten."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "While more than eight hundred million people go hungry every day. The writers say it fills them with anguish. That's a strong word. It's not just feeling sad, it's real emotional pain."
+      },
+      {
+       "speaker": "Sophie",
+       "text": "I've felt that, actually. When I was at uni I worked in a bakery, and every single night we'd throw out two huge bags of perfectly good bread."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "Two bags? Every night?"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "Every night. In the end I plucked up the courage to speak to my manager, and she agreed to send it all to a student hostel round the corner."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "Good for you. And it isn't only a moral issue, is it? There's the environmental side."
+      },
+      {
+       "speaker": "Sophie",
+       "text": "Right. If population and economic growth carry on at their current pace, we'd have to convert an area far greater than India into farmland. That means losing forests and grassland."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "And food waste already accounts for roughly eight percent of the world's greenhouse gases. So it makes up about eight percent of the total. I had no idea it was that much."
+      },
+      {
+       "speaker": "Sophie",
+       "text": "But then the tone shifts. Project Drawdown did an exhaustive study, so really thorough, nothing left out. And they reckon that basic adjustments could feed everyone without clearing any more land."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "Adjustments being small changes. I've made one of those, you'll be pleased to hear. Here in Taiwan, convenience stores drop the price of food that's close to its date. So most evenings, I go hunting for discount rice balls."
+      },
+      {
+       "speaker": "Sophie",
+       "text": "Hunting for rice balls. Is that conscientious, or are you just skint?"
+      },
+      {
+       "speaker": "Oliver",
+       "text": "Both! I care about doing the right thing, and I have no money."
+      },
+      {
+       "speaker": "Sophie",
+       "text": "Fair enough. In our flat, there are four of us sharing one fridge, so we've got a blue box with a label that says \"Eat Me First\". Anything about to go off goes in there, and it's free for anyone."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "Oh, I love that. My gran had her own version. Every Sunday she'd gather up all the leftover vegetables and make what she called everything soup."
+      },
+      {
+       "speaker": "Sophie",
+       "text": "Everything soup? That sounds like a bit of a gamble."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "It was never the same twice. But nothing was ever wasted in that house."
+      },
+      {
+       "speaker": "Sophie",
+       "text": "Okay, let's do the chart, because it's rather hopeful. If we keep going as we are, forty percent is wasted. In the plausible scenario, meaning it could realistically happen, that drops to twenty by twenty fifty."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "And the ambitious one gets us down to ten. So what's the secret ingredient? Robots? Some clever new technology?"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "That's what surprised me. There isn't one. It's exactly the same measures, only with three quarters of the world joining in instead of half. More people, not more magic."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "Hmm. But who ought to go first? For me, it's got to be the supermarkets and restaurants. They've got the power to revamp the whole supply chain."
+      },
+      {
+       "speaker": "Sophie",
+       "text": "I'm not so sure. I'd start with our own habits. If we keep buying things we never eat, no shop can fix that for us."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "Could we meet in the middle? What if students asked the canteen to offer a smaller portion of rice?"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "Oh, that's good. The canteen changes the menu, and we change what we order. Yes, I'm on board with that."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "So, any advice for the first-years listening?"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "One thing, and it takes five seconds. Take a photo of your fridge before you shop. Then you'll know what you've already got, and you won't come home with a third jar of the same jam."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "That photo would've saved my spinach. Now, the article asks us to be \"solutionists\". What do you make of that?"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "I think it means you stop waiting for the perfect plan. Change won't happen overnight, so you make one small choice at a time, and you keep going."
+      },
+      {
+       "speaker": "Oliver",
+       "text": "One small choice at a time. And between us, we might just save that third bag. Thanks for listening, everyone."
+      },
+      {
+       "speaker": "Sophie",
+       "text": "Take care. And do go and check the back of your fridge!"
+      }
+     ]
+    },
+    {
+     "id": "bilingual",
+     "label": "Bilingual",
+     "label_zh": "中英文雙語版",
+     "desc_zh": "台灣中文與英文穿插，帶出原文重點句",
+     "title": "救回第三袋食物",
+     "audio": "audio/unit3_bilingual.mp3",
+     "transcript": [
+      {
+       "speaker": "Sophie",
+       "text": "哈囉，歡迎收聽 Campus Reading Time，我是 Sophie。"
+      },
+      {
+       "speaker": "Oliver",
+       "text": "我是 Oliver。今天要聊 food waste，食物浪費。我要先自首一下。"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "你做了什麼？"
+      },
+      {
+       "speaker": "Oliver",
+       "text": "上個月我買了超大一袋菠菜，想說每天早上打一杯綠色果昔，很健康嘛。結果這個計畫，只維持了兩天。"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "那剩下的菠菜呢？"
+      },
+      {
+       "speaker": "Oliver",
+       "text": "我忘在冰箱裡，兩個禮拜後，它就變成一袋綠色的水了。"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "好可怕。不過你不孤單。這篇文章一開頭就說，想像你去市場，買了滿滿三袋食物，three full bags of groceries，結果還沒進家門，就把其中一袋丟進垃圾桶。"
+      },
+      {
+       "speaker": "Oliver",
+       "text": "這也太誇張了。就好像你買了三杯珍珠奶茶，然後直接把一杯倒進水槽。"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "聽了心好痛！可是課文說，collectively，全部的人加起來看，我們真的就是這樣。全世界有三成到四成的食物，根本沒有被吃掉。"
+      },
+      {
+       "speaker": "Oliver",
+       "text": "同時，還有超過八億人每天在挨餓。作者用了一個很重的字，a deep sense of anguish。Anguish，就是非常深的痛苦。"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "我懂那種感覺。我大學的時候在麵包店打工，每天晚上打烊，都要丟掉兩大袋麵包，而且都還好好的。"
+      },
+      {
+       "speaker": "Oliver",
+       "text": "每天兩大袋？太可惜了吧。"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "後來我鼓起勇氣去跟店長說，她就同意把麵包送給附近的學生宿舍。"
+      },
+      {
+       "speaker": "Oliver",
+       "text": "你好棒。而且這不只是可惜而已，對環境也有影響。課文說，food waste accounts for roughly eight percent of the world's greenhouse gases。"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "Account for，就是占了多少比例，所以大約占了百分之八的溫室氣體。如果我們什麼都不改變，以後還要砍掉比整個印度還大的森林和草原，拿來種東西。"
+      },
+      {
+       "speaker": "Oliver",
+       "text": "那有沒有好消息？"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "有。有一個組織叫 Project Drawdown，他們做了很完整的研究，an exhaustive study。結論是，只要做一些基本的調整，basic adjustments，不用再多開墾土地，也能餵飽全世界。"
+      },
+      {
+       "speaker": "Oliver",
+       "text": "調整的話，我有一個。我晚上會去便利商店，買快到期、有打折的飯糰。東西還是很安全，又便宜。"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "你是愛地球，還是愛省錢？"
+      },
+      {
+       "speaker": "Oliver",
+       "text": "兩個都有啦！"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "我們家也有一招。我跟三個室友共用一個冰箱，裡面有一個藍色的盒子，上面寫著 Eat Me First，先吃我。快壞掉的東西就放進去，誰都可以拿。"
+      },
+      {
+       "speaker": "Oliver",
+       "text": "好聰明喔。這讓我想到我外婆，她每個星期天都會把剩下的蔬菜，全部煮成一鍋湯，她叫它 everything soup。"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "Everything soup，什麼都有湯！好喝嗎？"
+      },
+      {
+       "speaker": "Oliver",
+       "text": "每次味道都不一樣，可是她家從來不浪費食物。"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "我們來看課文的圖表。照現在的做法，有四成的食物會浪費掉。第二種情況叫 plausible，就是合理、有可能做到的，可以降到兩成。"
+      },
+      {
+       "speaker": "Oliver",
+       "text": "第三種是 ambitious，比較有野心，可以降到一成。那是不是要靠什麼新科技？"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "沒有耶！方法一模一樣，只是參加的人，從一半變成四分之三。所以我會說，more people, not more magic。需要的是更多人，不是魔法。"
+      },
+      {
+       "speaker": "Oliver",
+       "text": "可是誰應該先改變？我覺得是超市跟餐廳，因為它們影響最大。"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "我不太同意。我覺得要從自己的習慣開始。如果我們一直亂買，店家也救不了我們啊。"
+      },
+      {
+       "speaker": "Oliver",
+       "text": "那不然各退一步。我們去請學生餐廳，提供小份的飯，怎麼樣？"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "這個好！餐廳改菜單，我們改點餐的方式，兩邊一起來。我同意。"
+      },
+      {
+       "speaker": "Oliver",
+       "text": "那你有什麼建議，要給大一的同學？"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "很簡單，只要五秒鐘。出門買東西以前，先拍一張冰箱的照片，這樣你就知道家裡還有什麼，不會重複買。"
+      },
+      {
+       "speaker": "Oliver",
+       "text": "如果我有拍，我的菠菜就得救了。最後，課文希望我們當 solutionists，你怎麼想？"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "我覺得就是，不要等完美的計畫。改變不會一夜之間發生，will not happen overnight。所以，one small choice at a time，一次做好一個小小的選擇。"
+      },
+      {
+       "speaker": "Oliver",
+       "text": "One small choice at a time. 大家一起，把第三袋食物救回來。謝謝收聽！"
+      },
+      {
+       "speaker": "Sophie",
+       "text": "掰掰，今天回家記得看一下你的冰箱喔。"
+      }
+     ]
+    }
+   ],
+   "vocabulary": [
+    {
+     "word": "consumption",
+     "pos": "n.",
+     "ipa": "/kənˈsʌmpʃən/",
+     "level": "B2",
+     "zh": "消費；食用",
+     "def": "the act of eating, drinking or using something",
+     "example": "This food was intended for human consumption."
+    },
+    {
+     "word": "scale",
+     "pos": "n.",
+     "ipa": "/skeɪl/",
+     "level": "B2",
+     "zh": "規模",
+     "def": "the size or level of something",
+     "example": "The scale of food loss is shocking."
+    },
+    {
+     "word": "current",
+     "pos": "adj.",
+     "ipa": "/ˈkʌrənt/",
+     "level": "B2",
+     "zh": "目前的",
+     "def": "happening or existing now",
+     "example": "We cannot continue at the current pace."
+    },
+    {
+     "word": "convert",
+     "pos": "v.",
+     "ipa": "/kənˈvɜːt/",
+     "level": "B2",
+     "zh": "轉變；轉換",
+     "def": "to change something into a different form or use",
+     "example": "Forests would be converted into farmland."
+    },
+    {
+     "word": "equivalent",
+     "pos": "n.",
+     "ipa": "/ɪˈkwɪvələnt/",
+     "level": "B2",
+     "zh": "相等物；等量",
+     "def": "something that has the same amount or value",
+     "example": "It would release the equivalent of 80 billion tonnes of carbon dioxide."
+    },
+    {
+     "word": "emission",
+     "pos": "n.",
+     "ipa": "/ɪˈmɪʃən/",
+     "level": "B2",
+     "zh": "排放（量）",
+     "def": "gas that is sent out into the air",
+     "example": "Wasting less food would cut emissions."
+    },
+    {
+     "word": "account for",
+     "pos": "phr. v.",
+     "ipa": "/əˈkaʊnt fɔː/",
+     "level": "B2",
+     "zh": "占（比例）",
+     "def": "to make up a part of a total",
+     "example": "Food waste accounts for roughly 8% of greenhouse gases."
+    },
+    {
+     "word": "adjustment",
+     "pos": "n.",
+     "ipa": "/əˈdʒʌstmənt/",
+     "level": "B2",
+     "zh": "調整",
+     "def": "a small change that improves something",
+     "example": "Basic adjustments could help feed the world."
+    },
+    {
+     "word": "eliminate",
+     "pos": "v.",
+     "ipa": "/ɪˈlɪmɪneɪt/",
+     "level": "B2",
+     "zh": "消除",
+     "def": "to remove something completely",
+     "example": "Eliminating waste would give us more food."
+    },
+    {
+     "word": "resource",
+     "pos": "n.",
+     "ipa": "/rɪˈzɔːs/",
+     "level": "B2",
+     "zh": "資源",
+     "def": "something useful, such as water, energy or land",
+     "example": "We would save water, energy and other resources."
+    },
+    {
+     "word": "ambitious",
+     "pos": "adj.",
+     "ipa": "/æmˈbɪʃəs/",
+     "level": "B2",
+     "zh": "有野心的；宏大的",
+     "def": "difficult to achieve and needing a lot of effort",
+     "example": "The ambitious plan cuts waste to 10%."
+    },
+    {
+     "word": "plausible",
+     "pos": "adj.",
+     "ipa": "/ˈplɔːzəbəl/",
+     "level": "C1",
+     "zh": "合理的；有可能的",
+     "def": "likely to be possible or true",
+     "example": "A plausible goal is to cut waste to 20%."
+    },
+    {
+     "word": "collectively",
+     "pos": "adv.",
+     "ipa": "/kəˈlektɪvli/",
+     "level": "B2+",
+     "zh": "共同地；整體而言",
+     "def": "as a group; all together",
+     "example": "Collectively, we throw away a third of our food."
+    },
+    {
+     "word": "anguish",
+     "pos": "n.",
+     "ipa": "/ˈæŋɡwɪʃ/",
+     "level": "C1",
+     "zh": "極度痛苦",
+     "def": "very great pain, sadness or worry",
+     "example": "The scale of food loss fills us with anguish."
+    },
+    {
+     "word": "exhaustive",
+     "pos": "adj.",
+     "ipa": "/ɪɡˈzɔːstɪv/",
+     "level": "C1",
+     "zh": "詳盡的；徹底的",
+     "def": "complete, with nothing left out",
+     "example": "The group completed an exhaustive study."
+    },
+    {
+     "word": "revamp",
+     "pos": "v.",
+     "ipa": "/ˌriːˈvæmp/",
+     "level": "C1",
+     "zh": "翻新；改造",
+     "def": "to change something in order to make it better",
+     "example": "Revamping the food chain takes time."
+    },
+    {
+     "word": "conscientious",
+     "pos": "adj.",
+     "ipa": "/ˌkɒnʃiˈenʃəs/",
+     "level": "C1",
+     "zh": "認真負責的",
+     "def": "careful to do what is right",
+     "example": "We should be conscientious about our choices."
+    },
+    {
+     "word": "deforestation",
+     "pos": "n.",
+     "ipa": "/diːˌfɒrɪˈsteɪʃən/",
+     "level": "主題詞",
+     "zh": "森林砍伐",
+     "def": "the cutting down of forests",
+     "example": "Wasting less food helps to avoid deforestation."
+    }
+   ],
+   "quiz": [
+    {
+     "id": "U3-Q01",
+     "type": "anchor",
+     "anchor_id": "U3-A1",
+     "question": "Why did Oliver's spinach go bad?",
+     "options": [
+      "His fridge stopped working for two days.",
+      "He bought it when it was already old.",
+      "He gave up his smoothie plan after two days.",
+      "His flatmates moved it out of the fridge."
+     ],
+     "answer": 2,
+     "explanation_en": "He planned to make a green smoothie every morning, but the plan lasted only two days.",
+     "explanation_zh": "Oliver 本來想每天早上打果昔，但計畫只維持兩天，菠菜就被遺忘在冰箱裡。"
+    },
+    {
+     "id": "U3-Q02",
+     "type": "anchor",
+     "anchor_id": "U3-A2",
+     "question": "What does Oliver compare throwing away one bag of food to?",
+     "options": [
+      "Buying three cinema tickets and watching only one of the films",
+      "Ordering a large pizza and eating one slice",
+      "Paying for a bus and then walking home",
+      "Buying three bubble teas and pouring one into the sink"
+     ],
+     "answer": 3,
+     "explanation_en": "Oliver says it is like buying three bubble teas and pouring one down the sink.",
+     "explanation_zh": "Oliver 用珍珠奶茶打比方：買三杯，卻把其中一杯倒進水槽。"
+    },
+    {
+     "id": "U3-Q03",
+     "type": "anchor",
+     "anchor_id": "U3-A3",
+     "question": "What happened after Sophie spoke to her manager at the bakery?",
+     "options": [
+      "The bakery sold the bread at half price.",
+      "The bread was given to a student hostel.",
+      "The bakery baked less bread each day.",
+      "Sophie took all the bread home."
+     ],
+     "answer": 1,
+     "explanation_en": "The bakery used to throw away two big bags every night. Then it gave the bread to a nearby student hostel.",
+     "explanation_zh": "麵包店原本每晚丟掉兩大袋麵包，Sophie 反映後改送給附近的學生宿舍。"
+    },
+    {
+     "id": "U3-Q04",
+     "type": "anchor",
+     "anchor_id": "U3-A4",
+     "question": "What does Oliver often buy at the convenience store in the evening?",
+     "options": [
+      "Rice balls that are close to their date",
+      "Fresh fruit and yoghurt for the next morning",
+      "Large packs of frozen vegetables",
+      "Bread that was baked that day"
+     ],
+     "answer": 0,
+     "explanation_en": "The rice balls are still safe, and he gets a discount.",
+     "explanation_zh": "Oliver 晚上會買快到期、有打折的飯糰，省錢又不浪費。"
+    },
+    {
+     "id": "U3-Q05",
+     "type": "anchor",
+     "anchor_id": "U3-A5",
+     "question": "What is the blue box in Sophie's fridge for?",
+     "options": [
+      "Food that belongs only to Sophie",
+      "Food that is too expensive to share",
+      "Food that will go bad soon",
+      "Food that is for Sunday lunch"
+     ],
+     "answer": 2,
+     "explanation_en": "The box says \"Eat Me First\", and anyone in the flat can take the food.",
+     "explanation_zh": "藍色盒子寫著「Eat Me First」，放快要壞掉的食物，室友都可以拿。"
+    },
+    {
+     "id": "U3-Q06",
+     "type": "anchor",
+     "anchor_id": "U3-A6",
+     "question": "What did Oliver's grandmother do every Sunday?",
+     "options": [
+      "She shopped at the local market.",
+      "She made soup from old vegetables.",
+      "She cooked for people in need.",
+      "She cleaned the whole kitchen."
+     ],
+     "answer": 1,
+     "explanation_en": "She used the leftover vegetables to make \"everything soup\".",
+     "explanation_zh": "外婆每週日把剩下的蔬菜煮成「everything soup」（什麼都有湯）。"
+    },
+    {
+     "id": "U3-Q07",
+     "type": "anchor",
+     "anchor_id": "U3-A7",
+     "question": "Oliver and Sophie disagree about who should change first. Which idea do they both support?",
+     "options": [
+      "Asking supermarkets to close two hours earlier every day",
+      "Asking the government for a new law",
+      "Asking restaurants to raise their prices",
+      "Asking the canteen to offer a smaller portion of rice"
+     ],
+     "answer": 3,
+     "explanation_en": "Oliver starts with supermarkets and restaurants, and Sophie starts with habits. The smaller portion brings both ideas together.",
+     "explanation_zh": "Oliver 認為超市和餐廳該先改，Sophie 認為從個人習慣開始；兩人都同意請學生餐廳提供小份飯。"
+    },
+    {
+     "id": "U3-Q08",
+     "type": "anchor",
+     "anchor_id": "U3-A8",
+     "question": "What advice does Sophie give to new students?",
+     "options": [
+      "Take a photo of your fridge before you shop.",
+      "Write a shopping list together with your flatmates.",
+      "Go shopping only once every two weeks.",
+      "Buy food in small shops near the campus."
+     ],
+     "answer": 0,
+     "explanation_en": "A photo takes five seconds and shows you what you already have.",
+     "explanation_zh": "Sophie 建議出門買東西前先拍一張冰箱的照片，就不會重複購買。"
+    },
+    {
+     "id": "U3-Q09",
+     "type": "interpretation",
+     "anchor_id": "U3-M1",
+     "question": "What does Sophie like about the plan that cuts waste to 10%?",
+     "options": [
+      "It uses clever new machines.",
+      "It is much cheaper than all of the other plans.",
+      "It needs more people, not new technology.",
+      "It only asks farmers to change."
+     ],
+     "answer": 2,
+     "explanation_en": "She sums it up as \"more people, not more magic\". The actions are the same, but more people take part.",
+     "explanation_zh": "Sophie 的詮釋是「more people, not more magic」：方法相同，只是參與的人更多。"
+    },
+    {
+     "id": "U3-Q10",
+     "type": "interpretation",
+     "anchor_id": "U3-M2",
+     "question": "According to the hosts, what does it mean to be a \"solutionist\"?",
+     "options": [
+      "Waiting until experts find a perfect plan",
+      "Making one small choice at a time",
+      "Telling other people what to eat",
+      "Giving all your extra money to charity"
+     ],
+     "answer": 1,
+     "explanation_en": "Sophie says not to wait for a perfect plan. Small choices, made together, can save the third bag.",
+     "explanation_zh": "Sophie 認為不必等完美計畫，一次做好一個小選擇，大家一起就能救回第三袋食物。"
+    }
+   ]
   }
  ]
 }
