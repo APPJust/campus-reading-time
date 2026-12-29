@@ -5,7 +5,7 @@
   const LETTERS = ["A", "B", "C", "D"];
   const SERIES = { basic_slow: "var(--s1)", natural_b2: "var(--s2)", bilingual: "var(--s3)" };
 
-  let content = null, pin = "";
+  let content = null, loading = null, pin = "";
   let raw = { learning_logs: [], quiz_results: [] };
   let demo = false;
   let groups = [];                       // 每位學生 × 單元一筆
@@ -293,9 +293,10 @@
 
   $("#pinForm").addEventListener("submit", async (e) => {
     e.preventDefault();
+    $("#pinBtn").disabled = true;
+    await loading;                       // 網路慢時，題庫還沒載完就按登入也要等，不能沒反應
     if (!content) return;
     pin = $("#pin").value;
-    $("#pinBtn").disabled = true;
     const err = await reload();
     $("#pinBtn").disabled = false;
     $("#pinError").textContent = err || "";
@@ -335,7 +336,7 @@
     if (t) { tip.textContent = t.dataset.tip; tip.style.left = Math.min(e.clientX + 12, innerWidth - tip.offsetWidth - 8) + "px"; tip.style.top = e.clientY + 16 + "px"; }
   });
 
-  (async function init() {
+  loading = (async function init() {
     $("#modeNote").textContent = online ? "輸入 Apps Script 設定的 TEACHER_PIN。" : "目前是離線展示模式，使用 config.js 裡的測試密碼。";
     try { content = await App.loadContent(); }
     catch (e) { $("#login").innerHTML = `<div class="card">${App.loadErrorHtml(e)}</div>`; }
